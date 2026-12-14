@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comunícate con Capella vía formulario, WhatsApp o Instagram. Consulta nuestras preguntas frecuentes sobre envíos y plata .925.">
+  <title>Contacto y Atención al Cliente | Capella Joyería .925</title>
+  <!-- Google Fonts: Playfair Display & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Estilos institucionales Capella -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- HEADER Y NAVEGACIÓN INSTITUCIONAL -->
+  <header class="capella-header">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Navegación principal de Capella">
+      <div class="container">
+        <a class="brand-logo" href="index.html" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ir a la página principal de Capella">
+          <span>Capella</span>
+          <i class="bi bi-stars brand-star" aria-hidden="true"></i>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- Botón Búsqueda Rápida con Tooltip -->
+          <button type="button" class="btn btn-link text-dark p-2" data-bs-toggle="modal" data-bs-target="#quickSearchModal" aria-label="Buscar joyería">
+            <i class="bi bi-search fs-5" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Buscar piezas de plata .925"></i>
+          </button>
+
+          <!-- Botón Bolsa de Compras (Offcanvas) -->
+          <button type="button" class="btn btn-link text-dark p-2 position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrito de compras">
+            <i class="bi bi-bag fs-5" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ver bolsa de compras"></i>
+            <span class="badge rounded-pill position-absolute top-0 start-100 translate-middle cart-badge-count" style="background-color: #591E2E; display: none;">0</span>
+          </button>
+
+          <!-- Botón Menú Responsivo -->
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#capellaNavbar" aria-controls="capellaNavbar" aria-expanded="false" aria-label="Alternar menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center order-lg-2" id="capellaNavbar">
+          <ul class="navbar-nav gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link " href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="catalogo.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="detalle-producto.html?id=anillo-estrella">Detalles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BANNER CONTACTO -->
+    <section class="page-banner">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-2 small">
+            <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none" style="color: #591E2E;">Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+          </ol>
+        </nav>
+        <h1 class="display-5 fw-bold mb-1">Contáctanos</h1>
+        <p class="lead text-muted mb-0">Estamos aquí para ayudarte con tus pedidos, tallas o dudas sobre nuestra joyería.</p>
+      </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL: FORMULARIO, CANALES DIRECTOS Y PREGUNTAS FRECUENTES -->
+    <section class="container my-5">
+      <div class="row g-4">
+        <!-- COLUMNA 1: FORMULARIO DE CONTACTO -->
+        <div class="col-lg-4">
+          <section class="p-4 border rounded-3 shadow-sm bg-white h-100" aria-labelledby="headingForm">
+            <h2 id="headingForm" class="h4 fw-bold mb-3">Formulario de contacto</h2>
+            <form id="capellaContactForm" novalidate>
+              <div class="mb-3">
+                <label for="contactName" class="form-label fw-medium">Nombre</label>
+                <input type="text" class="form-control" id="contactName" placeholder="Tu nombre completo" required>
+                <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label fw-medium">Correo electrónico</label>
+                <input type="email" class="form-control" id="contactEmail" placeholder="correo@ejemplo.com" required>
+                <div class="invalid-feedback">Por favor ingresa un correo electrónico válido.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label fw-medium">Mensaje</label>
+                <textarea class="form-control" id="contactMessage" rows="4" placeholder="Escribe tu consulta o comentario..." required></textarea>
+                <div class="invalid-feedback">Por favor escribe tu mensaje.</div>
+              </div>
+              <button type="submit" class="btn btn-capella-wine w-100" data-bs-toggle="tooltip" title="Enviar consulta al equipo Capella">
+                Enviar mensaje <i class="bi bi-send ms-1"></i>
+              </button>
+              <div id="contactFormAlert"></div>
+            </form>
+          </section>
+        </div>
+
+        <!-- COLUMNA 2: COMUNÍCATE CON NOSOTROS -->
+        <div class="col-lg-4">
+          <section class="p-4 border rounded-3 shadow-sm bg-white h-100 d-flex flex-column justify-content-between" aria-labelledby="headingSocial">
+            <div>
+              <h2 id="headingSocial" class="h4 fw-bold mb-3">Comunícate con nosotros</h2>
+              <p class="text-muted small mb-4">Recibe atención personalizada inmediata a través de nuestros canales oficiales:</p>
+
+              <a href="https://wa.me/525500000000?text=Hola%20Capella,%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n"
+                 target="_blank" rel="noopener"
+                 class="d-flex align-items-center gap-3 p-3 rounded-3 border text-decoration-none text-dark mb-3 shadow-sm"
+                 data-bs-toggle="tooltip" title="Abrir chat directo en WhatsApp">
+                <div class="rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 48px; height: 48px; background-color: #25D366;">
+                  <i class="bi bi-whatsapp fs-4"></i>
+                </div>
+                <div>
+                  <strong class="d-block">WhatsApp</strong>
+                  <small class="text-muted">Escríbenos aquí · Respuesta rápida</small>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/"
+                 target="_blank" rel="noopener"
+                 class="d-flex align-items-center gap-3 p-3 rounded-3 border text-decoration-none text-dark mb-3 shadow-sm"
+                 data-bs-toggle="tooltip" title="Visitar cuenta oficial de Instagram">
+                <div class="rounded-circle d-flex align-items-center justify-content-center text-white" style="width: 48px; height: 48px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);">
+                  <i class="bi bi-instagram fs-4"></i>
+                </div>
+                <div>
+                  <strong class="d-block">Instagram</strong>
+                  <small class="text-muted">@capella.mx</small>
+                </div>
+              </a>
+            </div>
+
+            <div class="p-3 rounded-3 bg-light border">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <strong class="small"><i class="bi bi-clock me-1" style="color: #591E2E;"></i>Horario de atención</strong>
+                <button type="button"
+                  class="btn btn-link btn-sm p-0 text-decoration-none"
+                  data-bs-toggle="popover"
+                  data-bs-trigger="focus"
+                  title="Atención Personalizada"
+                  data-bs-content="Lunes a Viernes de 9:00 a 19:00 hrs. Sábados de 10:00 a 15:00 hrs.">
+                  Ver horarios
+                </button>
+              </div>
+              <p class="small text-muted mb-2">Asesoría sobre tallas, envíos y disponibilidad.</p>
+              <a href="catalogo.html" class="btn btn-capella-outline btn-sm w-100">Ver catálogo</a>
+            </div>
+          </section>
+        </div>
+
+        <!-- COLUMNA 3: PREGUNTAS FRECUENTES (DETAILS / SUMMARY) E INFORMACIÓN DE COMPRAS -->
+        <div class="col-lg-4">
+          <section class="p-4 border rounded-3 shadow-sm bg-white h-100 d-flex flex-column justify-content-between" aria-labelledby="headingFaq">
+            <div>
+              <h2 id="headingFaq" class="h4 fw-bold mb-3">Preguntas frecuentes</h2>
+
+              <details class="border rounded-2 p-3 mb-2 bg-light" open>
+                <summary class="fw-semibold" style="cursor: pointer; color: #0E1A40;">
+                  ¿De qué está hecha la joyería?
+                </summary>
+                <p class="small text-muted mt-2 mb-0">
+                  Todas nuestras piezas están elaboradas en auténtica <strong>plata esterlina .925</strong> hipoalergénica con acabados de alta durabilidad.
+                </p>
+              </details>
+
+              <details class="border rounded-2 p-3 mb-2 bg-light">
+                <summary class="fw-semibold" style="cursor: pointer; color: #0E1A40;">
+                  ¿Tienen envío?
+                </summary>
+                <p class="small text-muted mt-2 mb-0">
+                  Sí, realizamos envíos seguros a todo México con número de rastreo y entregas locales acordadas.
+                </p>
+              </details>
+
+              <details class="border rounded-2 p-3 mb-2 bg-light">
+                <summary class="fw-semibold" style="cursor: pointer; color: #0E1A40;">
+                  ¿Cómo realizo un pedido?
+                </summary>
+                <p class="small text-muted mt-2 mb-0">
+                  Selecciona tus piezas en el catálogo, agrégalas a tu bolsa de compras o escríbenos directamente por WhatsApp o Instagram.
+                </p>
+              </details>
+
+              <details class="border rounded-2 p-3 mb-3 bg-light">
+                <summary class="fw-semibold" style="cursor: pointer; color: #0E1A40;">
+                  ¿Qué métodos de pago aceptan?
+                </summary>
+                <p class="small text-muted mt-2 mb-0">
+                  Aceptamos transferencias bancarias, tarjetas de débito/crédito y pagos contra entrega en puntos seleccionados.
+                </p>
+              </details>
+            </div>
+
+            <div class="p-3 rounded-3 border" style="background-color: #F3ECEA;">
+              <div class="d-flex align-items-center gap-3">
+                <i class="bi bi-bag-check fs-3" style="color: #591E2E;"></i>
+                <div>
+                  <strong class="d-block small">Información de compras</strong>
+                  <span class="small text-muted">Envíos a todo México | Pagos seguros</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE BÚSQUEDA RÁPIDA -->
+  <div class="modal fade" id="quickSearchModal" tabindex="-1" aria-labelledby="quickSearchLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title h5" id="quickSearchLabel">Buscar en Capella</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="input-group mb-3">
+            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+            <input type="search" id="quickSearchInput" class="form-control" placeholder="Escribe anillo, collar, luna, estrella...">
+          </div>
+          <div id="quickSearchResults" class="list-group list-group-flush"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFCANVAS CARRITO DE COMPRAS -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h5 mb-0" id="cartOffcanvasLabel">
+        <i class="bi bi-bag-heart me-2" style="color: #591E2E;"></i>Tu Bolsa Capella
+      </h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Subtotal estimado:</span>
+          <span id="cartTotalAmount" class="fs-5 fw-bold" style="color: #591E2E;">$0 MXN</span>
+        </div>
+        <button type="button" id="btnFinalizarCompra" class="btn btn-capella-wine w-100">
+          Finalizar compra <i class="bi bi-arrow-right ms-1"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA INSTITUCIONAL -->
+  <footer class="capella-footer">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4 text-center text-md-start">
+          <a href="index.html" class="text-white text-decoration-none brand-serif fs-4 fw-bold">
+            Capella <i class="bi bi-stars fs-6"></i>
+          </a>
+          <p class="small text-white-50 mb-0 mt-1">Joyería de plata .925 elegante y accesible.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="d-inline-flex align-items-center gap-3">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram oficial de Capella" data-bs-toggle="tooltip" title="Síguenos en Instagram (@capella.mx)">
+              <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok de Capella" data-bs-toggle="tooltip" title="Videos y colecciones en TikTok">
+              <i class="bi bi-tiktok fs-5"></i>
+            </a>
+            <a href="https://wa.me/525500000000" target="_blank" rel="noopener" aria-label="WhatsApp de Capella" data-bs-toggle="tooltip" title="Atención directa por WhatsApp">
+              <i class="bi bi-whatsapp fs-5"></i>
+            </a>
+            <span class="text-white-50">|</span>
+            <a href="contacto.html" class="small fw-medium">Contacto</a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <p class="small text-white-50 mb-0">&copy; 2026 Capella. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (incluye Popper para Tooltips y Popovers) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Lógica funcional Capella -->
+  <script src="js/app.js"></script>
+</body>
+</html>

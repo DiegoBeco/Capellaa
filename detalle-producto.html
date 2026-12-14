@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulta fotografías, material de fabricación, disponibilidad y precio de las piezas Capella.">
+  <title>Detalles del Producto | Capella Joyería .925</title>
+  <!-- Google Fonts: Playfair Display & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Estilos institucionales Capella -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- HEADER Y NAVEGACIÓN INSTITUCIONAL -->
+  <header class="capella-header">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Navegación principal de Capella">
+      <div class="container">
+        <a class="brand-logo" href="index.html" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ir a la página principal de Capella">
+          <span>Capella</span>
+          <i class="bi bi-stars brand-star" aria-hidden="true"></i>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- Botón Búsqueda Rápida con Tooltip -->
+          <button type="button" class="btn btn-link text-dark p-2" data-bs-toggle="modal" data-bs-target="#quickSearchModal" aria-label="Buscar joyería">
+            <i class="bi bi-search fs-5" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Buscar piezas de plata .925"></i>
+          </button>
+
+          <!-- Botón Bolsa de Compras (Offcanvas) -->
+          <button type="button" class="btn btn-link text-dark p-2 position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrito de compras">
+            <i class="bi bi-bag fs-5" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ver bolsa de compras"></i>
+            <span class="badge rounded-pill position-absolute top-0 start-100 translate-middle cart-badge-count" style="background-color: #591E2E; display: none;">0</span>
+          </button>
+
+          <!-- Botón Menú Responsivo -->
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#capellaNavbar" aria-controls="capellaNavbar" aria-expanded="false" aria-label="Alternar menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center order-lg-2" id="capellaNavbar">
+          <ul class="navbar-nav gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link " href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="catalogo.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="detalle-producto.html?id=anillo-estrella">Detalles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="productDetailSection" class="container my-4 my-md-5">
+      <!-- Navegación superior y regreso al catálogo -->
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+        <a href="catalogo.html" class="btn btn-capella-wine btn-sm" data-bs-toggle="tooltip" title="Regresar al catálogo completo">
+          <i class="bi bi-arrow-left me-1"></i> Volver al catálogo
+        </a>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0 small">
+            <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none" style="color: #591E2E;">Inicio</a></li>
+            <li class="breadcrumb-item"><a href="catalogo.html" class="text-decoration-none" style="color: #591E2E;">Catálogo</a></li>
+            <li id="breadcrumbProductName" class="breadcrumb-item active" aria-current="page">Anillo Estrella</li>
+          </ol>
+        </nav>
+      </div>
+
+      <article class="row g-5 align-items-start">
+        <!-- APARTADO 1: GALERÍA DE FOTOGRAFÍAS -->
+        <section class="col-lg-6" aria-label="Fotografías del producto">
+          <figure class="mb-3">
+            <img id="detailMainImage" src="img/anillo-estrella.jpg" alt="Fotografía principal del producto" class="detail-main-img shadow-sm">
+          </figure>
+          <div id="detailThumbnails" class="d-flex gap-2 flex-wrap" role="group" aria-label="Vistas adicionales del producto">
+            <!-- Miniaturas dinámicas desde js/app.js -->
+          </div>
+        </section>
+
+        <!-- APARTADO 2: INFORMACIÓN Y COMPRA DEL PRODUCTO -->
+        <section class="col-lg-6" aria-label="Información y compra del producto">
+          <span class="badge badge-plata mb-2">Garantía Capella .925</span>
+          <h1 id="detailProductName" class="display-6 fw-bold mb-2">Anillo Estrella</h1>
+          <p id="detailProductPrice" class="fs-3 fw-bold mb-3" style="color: #591E2E;">$299 MXN</p>
+
+          <ul class="list-unstyled border-top border-bottom py-3 mb-3">
+            <li class="mb-2">
+              <i class="bi bi-gem me-2" style="color: #0E1A40;"></i>
+              <strong>Material:</strong> <span id="detailProductMaterial">Plata .925</span>
+            </li>
+            <li class="mb-0">
+              <i class="bi bi-check-circle-fill text-success me-2"></i>
+              <strong>Disponibilidad:</strong> <span id="detailProductStock">En stock</span>
+            </li>
+          </ul>
+
+          <p id="detailProductShortDesc" class="text-muted mb-4">
+            Un diseño elegante y atemporal que brilla en cada detalle. Perfecto para cualquier ocasión.
+          </p>
+
+          <!-- Selector de Cantidad -->
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <label for="detailQtyInput" class="fw-semibold mb-0">Cantidad:</label>
+            <div class="input-group" style="width: 140px;">
+              <button type="button" id="btnQtyMinus" class="btn btn-outline-secondary" aria-label="Disminuir cantidad" data-bs-toggle="tooltip" title="Disminuir cantidad">−</button>
+              <input type="number" id="detailQtyInput" class="form-control text-center fw-semibold" value="1" min="1" max="20" readonly>
+              <button type="button" id="btnQtyPlus" class="btn btn-outline-secondary" aria-label="Aumentar cantidad" data-bs-toggle="tooltip" title="Aumentar cantidad">+</button>
+            </div>
+
+            <!-- Popover de Guía de Cuidados -->
+            <button type="button"
+              class="btn btn-link btn-sm text-decoration-none"
+              style="color: #0E1A40;"
+              data-bs-toggle="popover"
+              data-bs-trigger="focus"
+              title="Cuidados de tu Plata .925"
+              data-bs-content="Guarda tu pieza en su estuche Capella, evita el contacto directo con perfumes y límpiala con un paño seco de microfibra.">
+              <i class="bi bi-sparkles"></i> Cuidados de la pieza
+            </button>
+          </div>
+
+          <!-- Botones de Acción de Compra -->
+          <div class="d-grid gap-2 mb-4">
+            <button type="button" id="btnDetailAddToCart" class="btn btn-capella-wine btn-lg">
+              <i class="bi bi-bag-plus me-2"></i>Agregar al carrito
+            </button>
+            <button type="button" id="btnDetailBuyNow" class="btn btn-capella-navy btn-lg">
+              <i class="bi bi-lightning-charge-fill me-2"></i>Comprar ahora
+            </button>
+          </div>
+
+          <!-- Descripción Detallada -->
+          <div class="p-3 rounded-3 border bg-light mb-4">
+            <h2 class="h5 fw-bold mb-2">Descripción</h2>
+            <p id="detailProductLongDesc" class="mb-0 text-muted">
+              Anillo de plata .925 con zirconia, diseño minimalista y elegante.
+            </p>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2">
+            <a href="catalogo.html" class="btn btn-capella-outline flex-grow-1">
+              Continuar comprando <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+            <a href="contacto.html" class="btn btn-outline-secondary" data-bs-toggle="tooltip" title="¿Dudas sobre tallas o envíos? Contáctanos">
+              <i class="bi bi-chat-dots me-1"></i>Contacto
+            </a>
+          </div>
+        </section>
+      </article>
+    </section>
+  </main>
+
+  <!-- MODAL DE BÚSQUEDA RÁPIDA -->
+  <div class="modal fade" id="quickSearchModal" tabindex="-1" aria-labelledby="quickSearchLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title h5" id="quickSearchLabel">Buscar en Capella</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="input-group mb-3">
+            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+            <input type="search" id="quickSearchInput" class="form-control" placeholder="Escribe anillo, collar, luna, estrella...">
+          </div>
+          <div id="quickSearchResults" class="list-group list-group-flush"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFCANVAS CARRITO DE COMPRAS -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h5 mb-0" id="cartOffcanvasLabel">
+        <i class="bi bi-bag-heart me-2" style="color: #591E2E;"></i>Tu Bolsa Capella
+      </h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Subtotal estimado:</span>
+          <span id="cartTotalAmount" class="fs-5 fw-bold" style="color: #591E2E;">$0 MXN</span>
+        </div>
+        <button type="button" id="btnFinalizarCompra" class="btn btn-capella-wine w-100">
+          Finalizar compra <i class="bi bi-arrow-right ms-1"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA INSTITUCIONAL -->
+  <footer class="capella-footer">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4 text-center text-md-start">
+          <a href="index.html" class="text-white text-decoration-none brand-serif fs-4 fw-bold">
+            Capella <i class="bi bi-stars fs-6"></i>
+          </a>
+          <p class="small text-white-50 mb-0 mt-1">Joyería de plata .925 elegante y accesible.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="d-inline-flex align-items-center gap-3">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram oficial de Capella" data-bs-toggle="tooltip" title="Síguenos en Instagram (@capella.mx)">
+              <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok de Capella" data-bs-toggle="tooltip" title="Videos y colecciones en TikTok">
+              <i class="bi bi-tiktok fs-5"></i>
+            </a>
+            <a href="https://wa.me/525500000000" target="_blank" rel="noopener" aria-label="WhatsApp de Capella" data-bs-toggle="tooltip" title="Atención directa por WhatsApp">
+              <i class="bi bi-whatsapp fs-5"></i>
+            </a>
+            <span class="text-white-50">|</span>
+            <a href="contacto.html" class="small fw-medium">Contacto</a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <p class="small text-white-50 mb-0">&copy; 2026 Capella. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (incluye Popper para Tooltips y Popovers) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Lógica funcional Capella -->
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+/* ==========================================================================
+   CAPELLA JOYERÍA .925 - HOJA DE ESTILOS INSTITUCIONAL
+   Paleta: Azul Marino (#0E1A40), Vino (#591E2E), Fondos Claros (#FAFAFA / #FFFFFF)
+   ========================================================================== */
+
+:root {
+  --capella-navy: #0E1A40;
+  --capella-navy-hover: #172963;
+  --capella-wine: #591E2E;
+  --capella-wine-hover: #73273C;
+  --capella-blush: #F3ECEA;
+  --capella-light: #FAFAFA;
+  --capella-border: #E5E2E0;
+  --capella-text: #1F2430;
+  --capella-muted: #646B78;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--capella-text);
+  background-color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, h3, .brand-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--capella-navy);
+}
+
+/* Header & Navbar */
+.capella-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--capella-border);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+.brand-logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--capella-navy) !important;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.brand-star {
+  color: var(--capella-wine);
+  font-size: 1.15rem;
+}
+
+.navbar-nav .nav-link {
+  color: var(--capella-text);
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem !important;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--capella-wine);
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 1rem;
+  right: 1rem;
+  height: 2px;
+  background-color: var(--capella-wine);
+}
+
+/* Institutional Buttons */
+.btn-capella-wine {
+  background-color: var(--capella-wine);
+  border-color: var(--capella-wine);
+  color: #FFFFFF;
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 0.55rem 1.35rem;
+  transition: all 0.2s ease;
+}
+
+.btn-capella-wine:hover,
+.btn-capella-wine:focus {
+  background-color: var(--capella-wine-hover);
+  border-color: var(--capella-wine-hover);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.btn-capella-navy {
+  background-color: var(--capella-navy);
+  border-color: var(--capella-navy);
+  color: #FFFFFF;
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 0.55rem 1.35rem;
+  transition: all 0.2s ease;
+}
+
+.btn-capella-navy:hover,
+.btn-capella-navy:focus {
+  background-color: var(--capella-navy-hover);
+  border-color: var(--capella-navy-hover);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.btn-capella-outline {
+  background-color: transparent;
+  border: 1.5px solid var(--capella-navy);
+  color: var(--capella-navy);
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 0.5rem 1.25rem;
+  transition: all 0.2s ease;
+}
+
+.btn-capella-outline:hover {
+  background-color: var(--capella-navy);
+  color: #FFFFFF;
+}
+
+/* Hero Banners */
+.hero-section {
+  background: linear-gradient(120deg, #F5EEEC 0%, #EAE1DF 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-bg-img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+}
+
+.page-banner {
+  background: linear-gradient(115deg, #F4ECEA 0%, #E9DFDD 100%);
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--capella-border);
+}
+
+/* Product Cards */
+.product-card {
+  border: 1px solid var(--capella-border);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(14, 26, 64, 0.08);
+}
+
+.product-card-img-wrap {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: #F7F5F4;
+  position: relative;
+}
+
+.product-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.product-card:hover .product-card-img-wrap img {
+  transform: scale(1.04);
+}
+
+.badge-plata {
+  background-color: var(--capella-navy);
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+}
+
+.badge-nuevo {
+  background-color: var(--capella-wine);
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 0.72rem;
+}
+
+.product-price {
+  color: var(--capella-wine);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Sidebar Filters */
+.filter-sidebar {
+  background-color: var(--capella-light);
+  border: 1px solid var(--capella-border);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.category-filter-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  color: var(--capella-text);
+  font-size: 0.94rem;
+  transition: all 0.15s ease;
+}
+
+.category-filter-btn:hover,
+.category-filter-btn.active {
+  background-color: var(--capella-blush);
+  color: var(--capella-wine);
+  font-weight: 600;
+}
+
+/* Product Detail Gallery */
+.detail-main-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--capella-border);
+}
+
+.thumb-btn {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 2px;
+  background: #FFFFFF;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.thumb-btn.active,
+.thumb-btn:hover {
+  border-color: var(--capella-wine);
+}
+
+.thumb-btn img {
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Custom Popover & Tooltip Styling */
+.popover {
+  border-color: var(--capella-navy);
+  box-shadow: 0 8px 20px rgba(14, 26, 64, 0.15);
+}
+
+.popover-header {
+  background-color: var(--capella-navy);
+  color: #FFFFFF;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+}
+
+.tooltip-inner {
+  background-color: var(--capella-navy);
+  font-size: 0.8rem;
+  padding: 0.4rem 0.7rem;
+}
+
+.bs-tooltip-auto[data-popper-placement^=top] .tooltip-arrow::before,
+.bs-tooltip-top .tooltip-arrow::before {
+  border-top-color: var(--capella-navy);
+}
+
+.bs-tooltip-auto[data-popper-placement^=bottom] .tooltip-arrow::before,
+.bs-tooltip-bottom .tooltip-arrow::before {
+  border-bottom-color: var(--capella-navy);
+}
+
+/* Nosotros Cards */
+.significado-card {
+  background-color: var(--capella-blush);
+  border-left: 4px solid var(--capella-wine);
+  border-radius: 10px;
+}
+
+/* Footer */
+.capella-footer {
+  background-color: var(--capella-navy);
+  color: #FFFFFF;
+  padding: 2.2rem 0 1.6rem;
+  margin-top: auto;
+}
+
+.capella-footer a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.capella-footer a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* Range Input Accent */
+input[type="range"]::-webkit-slider-thumb {
+  background: var(--capella-wine);
+}
+input[type="range"]::-moz-range-thumb {
+  background: var(--capella-wine);
+}

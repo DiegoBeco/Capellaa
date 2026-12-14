@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora el catálogo completo de joyería de plata .925 de Capella: anillos, collares, pulseras, aretes y dijes.">
+  <title>Catálogo de Productos | Capella Joyería .925</title>
+  <!-- Google Fonts: Playfair Display & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Estilos institucionales Capella -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- HEADER Y NAVEGACIÓN INSTITUCIONAL -->
+  <header class="capella-header">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Navegación principal de Capella">
+      <div class="container">
+        <a class="brand-logo" href="index.html" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ir a la página principal de Capella">
+          <span>Capella</span>
+          <i class="bi bi-stars brand-star" aria-hidden="true"></i>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <!-- Botón Búsqueda Rápida con Tooltip -->
+          <button type="button" class="btn btn-link text-dark p-2" data-bs-toggle="modal" data-bs-target="#quickSearchModal" aria-label="Buscar joyería">
+            <i class="bi bi-search fs-5" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Buscar piezas de plata .925"></i>
+          </button>
+
+          <!-- Botón Bolsa de Compras (Offcanvas) -->
+          <button type="button" class="btn btn-link text-dark p-2 position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" aria-label="Abrir carrito de compras">
+            <i class="bi bi-bag fs-5" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ver bolsa de compras"></i>
+            <span class="badge rounded-pill position-absolute top-0 start-100 translate-middle cart-badge-count" style="background-color: #591E2E; display: none;">0</span>
+          </button>
+
+          <!-- Botón Menú Responsivo -->
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#capellaNavbar" aria-controls="capellaNavbar" aria-expanded="false" aria-label="Alternar menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center order-lg-2" id="capellaNavbar">
+          <ul class="navbar-nav gap-lg-2 my-2 my-lg-0">
+            <li class="nav-item">
+              <a class="nav-link " href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="catalogo.html">Catálogo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="detalle-producto.html?id=anillo-estrella">Detalles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BANNER DE CATÁLOGO -->
+    <section class="page-banner">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-2 small">
+            <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none" style="color: #591E2E;">Inicio</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Catálogo</li>
+          </ol>
+        </nav>
+        <h1 class="display-5 fw-bold mb-1">Nuestro catálogo</h1>
+        <p class="lead text-muted mb-0">Encuentra la pieza perfecta en auténtica plata .925.</p>
+      </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL: ASIDE DE FILTROS + CUADRÍCULA DE PRODUCTOS -->
+    <section class="container my-5">
+      <div class="row g-4">
+        <!-- ASIDE: FILTROS POR CATEGORÍA Y RANGO DE PRECIO -->
+        <aside class="col-lg-3" aria-label="Filtros de productos">
+          <div class="filter-sidebar sticky-lg-top" style="top: 90px;">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h2 class="h5 fw-bold mb-0">Categorías</h2>
+              <button type="button"
+                class="btn btn-link btn-sm p-0 text-muted"
+                data-bs-toggle="popover"
+                data-bs-trigger="focus"
+                title="Ayuda de búsqueda"
+                data-bs-content="Selecciona una categoría y ajusta el deslizador de precio máximo; luego presiona <strong>Filtrar</strong>.">
+                <i class="bi bi-question-circle"></i>
+              </button>
+            </div>
+
+            <div class="d-flex flex-column gap-1 mb-4" role="group" aria-label="Seleccionar categoría">
+              <button type="button" class="category-filter-btn active" data-category="Todas">
+                <span>Todas las piezas</span>
+                <span class="badge bg-secondary-subtle text-dark">8</span>
+              </button>
+              <button type="button" class="category-filter-btn" data-category="Anillos">
+                <span>Anillos</span>
+                <span class="badge bg-secondary-subtle text-dark">2</span>
+              </button>
+              <button type="button" class="category-filter-btn" data-category="Collares y cadenas">
+                <span>Collares y cadenas</span>
+                <span class="badge bg-secondary-subtle text-dark">2</span>
+              </button>
+              <button type="button" class="category-filter-btn" data-category="Pulseras">
+                <span>Pulseras</span>
+                <span class="badge bg-secondary-subtle text-dark">2</span>
+              </button>
+              <button type="button" class="category-filter-btn" data-category="Aretes">
+                <span>Aretes</span>
+                <span class="badge bg-secondary-subtle text-dark">1</span>
+              </button>
+              <button type="button" class="category-filter-btn" data-category="Dijes y accesorios">
+                <span>Dijes y accesorios</span>
+                <span class="badge bg-secondary-subtle text-dark">1</span>
+              </button>
+            </div>
+
+            <hr>
+
+            <h2 class="h5 fw-bold mb-2">Precio</h2>
+            <label for="priceRangeInput" id="priceRangeValue" class="form-label small fw-semibold" style="color: #591E2E;">
+              $0 – $500 MXN
+            </label>
+            <input type="range" class="form-range mb-3" id="priceRangeInput" min="150" max="500" step="10" value="500">
+
+            <div class="d-grid gap-2">
+              <button type="button" id="btnAplicarFiltros" class="btn btn-capella-wine btn-sm" data-bs-toggle="tooltip" title="Aplicar el rango de precio seleccionado">
+                Filtrar
+              </button>
+              <button type="button" id="btnLimpiarFiltros" class="btn btn-capella-outline btn-sm" data-bs-toggle="tooltip" title="Restablecer todos los filtros">
+                Limpiar filtros
+              </button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- SECTION: LISTADO Y ORDENAMIENTO DE PRODUCTOS -->
+        <section class="col-lg-9" aria-label="Listado de joyería disponible">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 pb-2 border-bottom">
+            <p id="catalogResultCount" class="mb-0 text-muted small fw-medium">Mostrando 8 piezas</p>
+            <div class="d-flex align-items-center gap-2">
+              <label for="sortOrderSelect" class="small text-muted text-nowrap mb-0">Ordenar por:</label>
+              <select id="sortOrderSelect" class="form-select form-select-sm" style="width: auto;">
+                <option value="default">Relevancia</option>
+                <option value="price-asc">Menor precio</option>
+                <option value="price-desc">Mayor precio</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Cuadrícula dinámica controlada por js/app.js -->
+          <div id="catalogProductsGrid" class="row g-4"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE BÚSQUEDA RÁPIDA -->
+  <div class="modal fade" id="quickSearchModal" tabindex="-1" aria-labelledby="quickSearchLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title h5" id="quickSearchLabel">Buscar en Capella</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="input-group mb-3">
+            <span class="input-group-text bg-white"><i class="bi bi-search"></i></span>
+            <input type="search" id="quickSearchInput" class="form-control" placeholder="Escribe anillo, collar, luna, estrella...">
+          </div>
+          <div id="quickSearchResults" class="list-group list-group-flush"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFCANVAS CARRITO DE COMPRAS -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom">
+      <h2 class="offcanvas-title h5 mb-0" id="cartOffcanvasLabel">
+        <i class="bi bi-bag-heart me-2" style="color: #591E2E;"></i>Tu Bolsa Capella
+      </h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <span class="fw-semibold">Subtotal estimado:</span>
+          <span id="cartTotalAmount" class="fs-5 fw-bold" style="color: #591E2E;">$0 MXN</span>
+        </div>
+        <button type="button" id="btnFinalizarCompra" class="btn btn-capella-wine w-100">
+          Finalizar compra <i class="bi bi-arrow-right ms-1"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA INSTITUCIONAL -->
+  <footer class="capella-footer">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4 text-center text-md-start">
+          <a href="index.html" class="text-white text-decoration-none brand-serif fs-4 fw-bold">
+            Capella <i class="bi bi-stars fs-6"></i>
+          </a>
+          <p class="small text-white-50 mb-0 mt-1">Joyería de plata .925 elegante y accesible.</p>
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="d-inline-flex align-items-center gap-3">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram oficial de Capella" data-bs-toggle="tooltip" title="Síguenos en Instagram (@capella.mx)">
+              <i class="bi bi-instagram fs-5"></i>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok de Capella" data-bs-toggle="tooltip" title="Videos y colecciones en TikTok">
+              <i class="bi bi-tiktok fs-5"></i>
+            </a>
+            <a href="https://wa.me/525500000000" target="_blank" rel="noopener" aria-label="WhatsApp de Capella" data-bs-toggle="tooltip" title="Atención directa por WhatsApp">
+              <i class="bi bi-whatsapp fs-5"></i>
+            </a>
+            <span class="text-white-50">|</span>
+            <a href="contacto.html" class="small fw-medium">Contacto</a>
+          </div>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <p class="small text-white-50 mb-0">&copy; 2026 Capella. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (incluye Popper para Tooltips y Popovers) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Lógica funcional Capella -->
+  <script src="js/app.js"></script>
+</body>
+</html>
